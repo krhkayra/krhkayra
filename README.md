@@ -1,33 +1,20 @@
-<!--  Merhaba, ben Kayra
-<br>
-Ben bir yazılım geliştiricisiyim. 2 yıl kendi deneyimim ve 4 yıl mesleki lisede olmakla birlikte, toplam 6 yıldır yazılım geliştirme alanı içerisinde irili-ufaklı projeler geliştiriyorum. Büyük oranda Python ve Linux ile çalışıyorum
+# Kayra
 
-Projelerle uğraşmadığım zamanlarda rehberler hazırlıyorum veya göz önünde olmayan dağıtımlar için popüler bazı projeleri paketliyorum
--->
+**Software Developer · Open Source Contributor**
 
-<h1 align="center"> Merhaba, ben Kayra.</h1>
-<br>
-Yazılım geliştiricisiyim. 2 yıl alaylı olarak, 4 yıl mesleki eğitim ardından 2025'te meslekî okuldan mezun oldum. 
-<!--<p align="left"> <img src="https://komarev.com/ghpvc/?username=kayrakrh&label=Profile%20views&color=0e75b6&style=flat" alt="kayrakrh" /> </p>-->
+Yazılım geliştirmeyle yaklaşık 7 yıldır ilgileniyorum. Bunun 4 yılı mesleki eğitim, 3 yılı ise bağımsız çalışmalar ve kişisel projelerle geçti. 2025 yılında meslekî eğitimimi tamamladım.
 
-İrili ufaklı projeler geliştiriyorum.
-<br>
-Yazılım projeleriyle uğraşmıyorsam muhtemelen rehber hazırlıyor veya yazılım paketliyorumdur
+Ağırlıklı olarak Rust ve Linux ekosisteminde çalışıyorum. Kişisel projeler geliştirmenin yanı sıra Linux kullanıcıları için rehberler hazırlıyor ve daha az bilinen dağıtımlar için yazılım paketliyorum.
 
-### Yeteneklerim ve Kullandığım Araçlar
-[![My Skills](https://skillicons.dev/icons?i=bun,cs,python,linux,androidstudio,java,vscodium)](https://skillicons.dev)
+### Technologies & Tools
 
-### İletişim
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bgmkayra@proton.me)
-[![Matrix](https://img.shields.io/badge/Matrix-8A2BE2?logo=matrix&logoColor=white)](https://matrix.to/#/@krhkayra:matrix.org)
-<!-- Burası biraz sade kaldı. Burası için iletişim kanalları eklesem iyi olur. Belki Matrix fln? -->
+[![Skills](https://skillicons.dev/icons?i=python,cs,java,bun,linux,androidstudio,vscodium)](https://skillicons.dev)
 
-### Diller
-|  Çalışabildiğim Diller  | Öğrendiğim/Planladığım Diller |
-|---|---|
-| 🇹🇷 / 🇦🇿 / 🇺🇸 | 🇯🇵 (N5) / 🇬🇷 |
-<!-- kendime not: Pontusca için emoji ara.-->
+### Projects
 
-## Projelerim ve Rehberlerim
-- [Son Kullanıcı İçin Linux Rehberi](https://github.com/kayrakrh/Linux-Rehberi)
-- [Paketlediğim yazılımların listesi](https://github.com/kayrakrh/paket-listesi)
+- [Linux Guide](https://github.com/kayrakrh/Linux-Rehberi) — Linux guides for end users.
+- [Package List](https://github.com/kayrakrh/paket-listesi) — Software packages and distribution contributions.
+
+### Contact
+
+[![Email](https://img.shields.io/badge/Email-ProtonMail-6D4AFF?style=flat&logo=protonmail)](mailto:bgmkayra@proton.me) [![Matrix](https://img.shields.io/badge/Matrix-Contact-0DBD8B?style=flat&logo=matrix)](https://matrix.to/#/@krhkayra:matrix.org) [![GitHub](https://img.shields.io/badge/GitHub-kayrakrh-181717?style=flat&logo=github)](https://github.com/kayrakrh)

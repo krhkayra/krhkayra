@@ -17,4 +17,5 @@ Ağırlıklı olarak Rust ve Linux ekosisteminde çalışıyorum. Kişisel proje
 
 ### Contact
 
-[![Email](https://img.shields.io/badge/Email-ProtonMail-6D4AFF?style=flat&logo=protonmail)](mailto:bgmkayra@proton.me) [![Matrix](https://img.shields.io/badge/Matrix-Contact-0DBD8B?style=flat&logo=matrix)](https://matrix.to/#/@krhkayra:matrix.org) [![GitHub](https://img.shields.io/badge/GitHub-kayrakrh-181717?style=flat&logo=github)](https://github.com/kayrakrh)
+<!-- [![Email](https://img.shields.io/badge/Email-ProtonMail-6D4AFF?style=flat&logo=protonmail)](mailto:) -->
+[![Matrix](https://img.shields.io/badge/Matrix-Contact-0DBD8B?style=flat&logo=matrix)](https://matrix.to/#/@krhkayra:matrix.org) [![GitHub](https://img.shields.io/badge/GitHub-kayrakrh-181717?style=flat&logo=github)](https://github.com/kayrakrh)
